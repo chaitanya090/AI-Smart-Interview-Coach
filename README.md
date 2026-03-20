@@ -5,7 +5,6 @@ A Flask-based web application that helps users practice interview questions, tra
 ## Overview
 
 AI Smart Interview Coach provides:
-- User authentication (signup/login)
 - Category-based interview practice
 - Question and answer evaluation with feedback
 - Attempt history and score tracking
@@ -20,25 +19,6 @@ The app uses SQLite for local data storage and server-rendered HTML templates fo
 - Flask
 - SQLite (built-in Python module)
 - HTML, CSS, Jinja2 templates
-
-## Project Structure
-
-```text
-AI_Interview_Coach/
-├── app.py
-├── interview_coach.db
-├── static/
-│   ├── style.css
-│   ├── files/
-│   └── logos/
-└── templates/
-    ├── signin.html
-    ├── home.html
-    ├── dashboard.html
-    ├── interview.html
-    ├── results.html
-    └── ...
-```
 
 ## Local Setup
 
@@ -90,21 +70,6 @@ Open that URL in your browser.
 4. Receive score-based feedback and suggestions.
 5. Review past attempts and performance trends.
 
-## Data Storage
-
-The application stores local data in SQLite:
-- users
-- interview_results
-- interview_result_items
-- interview_questions
-
-Database file:
-- interview_coach.db
-
-## Important Notes
-
-- This project currently stores passwords in plain text for local/demo usage. For production, use password hashing (for example, Werkzeug security helpers).
-- Do not commit sensitive data, production secrets, or real user data.
 
 ## Future Improvements
 
